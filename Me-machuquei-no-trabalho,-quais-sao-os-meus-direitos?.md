@@ -1,4 +1,4 @@
-[Me machuquei no trabalho, quais são os meus direitos?](https://melloadvogados.com.br/me-machuquei-no-trabalho-quais-sao-os-meus-direitos/)
+[Me machuquei no trabalho, quais sao os meus direitos?](https://melloadvogados.com.br/me-machuquei-no-trabalho-quais-sao-os-meus-direitos/)
 1 – Comunicação de Acidente de Trabalho (CAT):
 O CAT é a comunicação do acidente de trabalho as empresas são obrigadas a emitir esse documento. 
 
